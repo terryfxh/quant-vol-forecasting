@@ -1,0 +1,40 @@
+{
+  "source": "simulate",
+  "ticker": "SIM",
+  "n_obs": 4000,
+  "train": 2400,
+  "test": 1599,
+  "garch_fit": {
+    "omega": 0.06787,
+    "alpha": 0.08877,
+    "beta": 0.88443,
+    "persistence": 0.9732,
+    "loglik": -4365.1
+  },
+  "scores": {
+    "EWMA(0.94)": {
+      "MSE_vs_proxy": 19.6749,
+      "QLIKE_vs_proxy": 1.33694,
+      "MSE_vs_true": 0.1501,
+      "QLIKE_vs_true": 0.01151
+    },
+    "GARCH(1,1)": {
+      "MSE_vs_proxy": 19.6046,
+      "QLIKE_vs_proxy": 1.32959,
+      "MSE_vs_true": 0.0088,
+      "QLIKE_vs_true": 0.00048
+    },
+    "GBT (ML)": {
+      "MSE_vs_proxy": 19.8988,
+      "QLIKE_vs_proxy": 1.36807,
+      "MSE_vs_true": 1.922,
+      "QLIKE_vs_true": 0.24267
+    }
+  },
+  "true_params": {
+    "omega": 0.05,
+    "alpha": 0.08,
+    "beta": 0.9,
+    "persistence": 0.98
+  }
+}
